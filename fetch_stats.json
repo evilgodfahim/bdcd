@@ -7,23 +7,23 @@
     },
     "https://evilgodfahim.github.io/ds/business.xml": {
       "fetched": 500,
-      "passed_age": 22,
-      "capped": 22
-    },
-    "https://en.prothomalo.com/feed/": {
-      "fetched": 7,
       "passed_age": 7,
       "capped": 7
     },
+    "https://en.prothomalo.com/feed/": {
+      "fetched": 0,
+      "passed_age": 0,
+      "capped": 0
+    },
     "https://evilgodfahim.github.io/tbs/articles.xml": {
       "fetched": 500,
-      "passed_age": 59,
-      "capped": 59
+      "passed_age": 30,
+      "capped": 30
     },
     "https://evilgodfahim.github.io/dstar/feeds/feed.xml": {
       "fetched": 500,
-      "passed_age": 6,
-      "capped": 6
+      "passed_age": 15,
+      "capped": 15
     },
     "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml": {
       "fetched": 12,
@@ -36,8 +36,8 @@
       "capped": 100
     },
     "https://evilgodfahim.github.io/fen/fe_homepage.xml": {
-      "fetched": 112,
-      "passed_age": 112,
+      "fetched": 109,
+      "passed_age": 109,
       "capped": 100
     },
     "https://evilgodfahim.github.io/fen/fe_today.xml": {
@@ -47,18 +47,18 @@
     },
     "https://evilgodfahim.github.io/wl/pau.xml": {
       "fetched": 500,
-      "passed_age": 129,
+      "passed_age": 142,
       "capped": 100
     },
     "https://evilgodfahim.github.io/ds/todays_news.xml": {
       "fetched": 500,
-      "passed_age": 65,
-      "capped": 65
+      "passed_age": 66,
+      "capped": 66
     },
     "https://evilgodfahim.github.io/bben/feed.xml": {
-      "fetched": 261,
-      "passed_age": 0,
-      "capped": 0
+      "fetched": 270,
+      "passed_age": 9,
+      "capped": 9
     },
     "https://evilgodfahim.github.io/wl/reuters.xml": {
       "fetched": 500,
@@ -68,16 +68,16 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 3966
+    "DIRECT": 3965
   },
-  "total_fetched": 3966,
-  "total_passed_age": 986,
-  "total_new": 166,
-  "total_signal": 32,
+  "total_fetched": 3965,
+  "total_passed_age": 964,
+  "total_new": 167,
+  "total_signal": 35,
   "total_longread": 0,
-  "total_signal_deduped": 32,
+  "total_signal_deduped": 35,
   "total_longread_deduped": 0,
-  "timestamp": "2026-12-04T16:14:11.063980",
+  "timestamp": "2026-12-04T23:18:11.611411",
   "total_signal_gemini": 231,
-  "total_signal_mistral": 32
+  "total_signal_mistral": 35
 }
