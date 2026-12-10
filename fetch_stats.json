@@ -7,23 +7,23 @@
     },
     "https://evilgodfahim.github.io/ds/business.xml": {
       "fetched": 500,
-      "passed_age": 15,
-      "capped": 15
+      "passed_age": 9,
+      "capped": 9
     },
     "https://en.prothomalo.com/feed/": {
-      "fetched": 2,
-      "passed_age": 2,
-      "capped": 2
+      "fetched": 14,
+      "passed_age": 14,
+      "capped": 14
     },
     "https://evilgodfahim.github.io/tbs/articles.xml": {
       "fetched": 500,
-      "passed_age": 60,
-      "capped": 60
+      "passed_age": 134,
+      "capped": 100
     },
     "https://evilgodfahim.github.io/dstar/feeds/feed.xml": {
       "fetched": 500,
-      "passed_age": 20,
-      "capped": 20
+      "passed_age": 16,
+      "capped": 16
     },
     "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml": {
       "fetched": 12,
@@ -47,18 +47,18 @@
     },
     "https://evilgodfahim.github.io/wl/pau.xml": {
       "fetched": 500,
-      "passed_age": 74,
-      "capped": 74
+      "passed_age": 88,
+      "capped": 88
     },
     "https://evilgodfahim.github.io/ds/todays_news.xml": {
       "fetched": 500,
-      "passed_age": 59,
-      "capped": 59
+      "passed_age": 58,
+      "capped": 58
     },
     "https://evilgodfahim.github.io/bben/feed.xml": {
-      "fetched": 336,
-      "passed_age": 7,
-      "capped": 7
+      "fetched": 340,
+      "passed_age": 10,
+      "capped": 10
     },
     "https://evilgodfahim.github.io/wl/reuters.xml": {
       "fetched": 500,
@@ -68,16 +68,16 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 3992
+    "DIRECT": 4008
   },
-  "total_fetched": 3992,
-  "total_passed_age": 891,
-  "total_new": 222,
-  "total_signal": 52,
+  "total_fetched": 4008,
+  "total_passed_age": 983,
+  "total_new": 253,
+  "total_signal": 42,
   "total_longread": 0,
-  "total_signal_deduped": 52,
+  "total_signal_deduped": 42,
   "total_longread_deduped": 0,
-  "timestamp": "2026-12-09T18:17:57.499369",
+  "timestamp": "2026-12-10T07:41:51.219553",
   "total_signal_gemini": 231,
-  "total_signal_mistral": 52
+  "total_signal_mistral": 42
 }
