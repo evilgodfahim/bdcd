@@ -4,233 +4,7 @@
     <title>Curated News</title>
     <link>https://yourusername.github.io/yourrepo/</link>
     <description>AI-curated signal: Bangladesh affairs and international geopolitics</description>
-    <lastBuildDate>Wed, 16 Dec 2026 17:33:57 +0000</lastBuildDate>
-    <item>
-      <title>Dhaka set to roll out red carpet for Maldivian President Md Muizzu</title>
-      <link>https://www.dhakatribune.com/bangladesh/foreign-affairs/427143/dhaka-set-to-roll-out-red-carpet-for-maldivian</link>
-      <guid isPermaLink="true">https://www.dhakatribune.com/bangladesh/foreign-affairs/427143/dhaka-set-to-roll-out-red-carpet-for-maldivian</guid>
-      <description>Bangladesh is preparing to roll out the red carpet for Maldivian President Mohamed Muizzu, who is scheduled to undertake a state visit to Dhaka from December 13 to 15 in a significant diplomatic engagement aimed at deepening bilateral relations between the two South Asian nations.
-
-The high-profile state visit, the first by a foreign head of state or government since the BNP-led government assumed office last February, is expected to inject fresh momentum into longstanding ties, with both sides looking to expand cooperation in key areas, including trade, investment, tourism, education, human resource development and maritime connectivity.
-
-The three-day visit underscores the growing importance both countries attach to strengthening their partnership amid evolving regional and global dynamics.
-
-Beyond ceremonial engagements, the visit is expected to provide an important platform for high-level discussions on shared priorities, exploring new avenues for economic collaboration and reinforcing mutual support on regional and international issues.
-
-Dhaka and Malé are keen to translate their longstanding friendship into more substantive cooperation, with the visit carrying the potential to open a new chapter in Bangladesh-Maldives relations, officials said.
-
-President Mirza Fakhrul Islam Alamgir will host a state banquet in honor of the Maldivian President, a senior official told UNB, noting that President Muizzu is scheduled to arrive in Dhaka at 4:00 pm on December 13 and depart on the night of December 15.
-
-In addition to official talks between the two sides, Prime Minister Tarique Rahman and State Minister for Foreign Affairs Humaiun Kobir will hold courtesy meetings with the Maldivian President.
-
-The University of Dhaka has indicated that President Muizzu may be awarded an honorary degree of Doctor of Laws or Doctor of Science during the visit.
-
-A high-level business forum is also on the itinerary. Ahead of the visit, State Minister for Foreign Affairs Humaiun Kobir held a bilateral meeting with Maldivian Foreign Minister Iruthisham Adam on the sidelines of the 2026 UN Water Conference in Abu Dhabi, the United Arab Emirates, on Wednesday.
-
-The State Minister conveyed Bangladesh's eagerness to welcome the Maldivian President on his upcoming state visit to Bangladesh from December 13 to 15.
-
-They discussed enhancing cooperation in agriculture and food security, shipping, tourism, religious affairs, cultural exchange, youth and sports, climate and the environment, education, and skills development, according to the Ministry of Foreign Affairs.
-
-State Minister Kobir outlined Bangladesh's water security challenges and highlighted the need to enhance regional cooperation in water security and other related areas. Various other regional and multilateral issues of mutual interest were also discussed during the meeting.
-
-Dr A K M Shahabuddin, Secretary of the Ministry of Water Resources; Dr Saimum Parvez, Special Assistant to the Prime Minister for Environment, Forests and Climate Change; Professor Dr SM Abdul-Awal, Principal Coordinator to the Prime Minister on SDGs; and Tareq Ahmed, Bangladesh's Ambassador to the United Arab Emirates (UAE), were also present at the meeting.
-
-Bangladesh's Ambassador to the Maldives, Dr Md Nazmul Islam, has said that bilateral security cooperation is vital to regional peace, stability and mutual trust.
-
-For Bangladesh and the Maldives, two brotherly nations bound by longstanding friendship, strengthening cooperation in this area holds particular significance, he said.
-
-The envoy met Ibrahim Latheef, a retired Deputy Commissioner and Lieutenant Colonel who serves as National Security Adviser to the President of the Maldives, at the President's Office. They exchanged views on enhancing bilateral security cooperation and institutional engagement.
-
-He reaffirmed Bangladesh's commitment to constructive regional engagement and closer security cooperation.</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/09/c2b0541f65f24689a09384db2cc30c1e-6b1989276dee5.png" />
-      <enclosure url="https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/09/c2b0541f65f24689a09384db2cc30c1e-6b1989276dee5.png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>Govt networks face multi-stage cyberattacks, CIRT warns</title>
-      <link>https://www.dhakatribune.com/feature/tech/427146/govt-networks-face-multi-stage-cyberattacks-cirt</link>
-      <guid isPermaLink="true">https://www.dhakatribune.com/feature/tech/427146/govt-networks-face-multi-stage-cyberattacks-cirt</guid>
-      <description>The government's Computer Incident Response Team has detected multiple stages of cyberattacks targeting the websites, servers and internal networks of various government institutions across the country.
-
-According to the alert, the attackers gain access by exploiting security vulnerabilities in servers and weak passwords. They then attempt to steal information and spread to other systems on the network.
-
-These findings emerged from forensic investigations conducted by the Bangladesh Government's Computer Incident Response Team (BGD e-GOV CIRT) and the Bangladesh Computer Council (BCC) at various government institutions.
-
-In a security alert published on December 9, BGD e-GOV CIRT classified the incidents as posing a "critical" level of risk. However, the alert did not specify how many government institutions or servers had been affected, or how much information had been stolen. The agency also did not provide details about which institutions had been targeted.
-
-The alert stated that the attackers first identify security vulnerabilities in government servers, websites and administrative systems connected to the internet.
-
-Attempts to access servers have been observed using flaws in outdated software in some cases, weak passwords in others, and stolen credentials and access information in yet others.
-
-After initially gaining control of a server, the attackers establish mechanisms to maintain their access to it. They then collect important information stored on the server and attempt to access other servers and databases on the same network.
-
-BGD e-GOV CIRT's investigation identified seven types of activities involved in the attacks. However, not all stages were observed in every incident.
-
-Stage 1: The attackers look for security flaws in government servers and websites connected to the internet. They seek opportunities to gain initial access by attempting unauthorised entry into administrative systems and using weak passwords.
-
-Stage 2: After accessing a server, they install malicious code or programmes to control it remotely. Such programmes are known as web shells. Through these, attackers can send commands to the server, collect files, add new files and view various information on the server.
-
-Stage 3: They attempt to gain greater control from an ordinary user's access level. In other words, they use an account that allows limited operations to try to obtain administrative-level control of the server. In some cases, the creation of new accounts with the highest level of privileges has also been detected.
-
-Stage 4: The attackers collect passwords, security keys, database access information, confidential software settings and administrative-level information stored on the server. This information can create opportunities to access other servers belonging to the same institution.
-
-Stage 5: They establish mechanisms to maintain control of the server. To do so, they create hidden accounts, unauthorised security keys, malicious programmes that launch automatically and concealed entry points. As a result, even if the original vulnerability in the server is fixed, the attackers may be able to gain access again if these hidden mechanisms are not removed.
-
-Stage 6: They use the affected server to identify other servers, computers and databases on the institution's internal network. If the same password is used elsewhere, they also attempt to exploit it. This process of moving from one server to another within a network is known as lateral movement.
-
-Stage 7: Incidents of unauthorised access to various applications and databases, information collection and changes to website settings have occurred. In some cases, the investigation team also detected incidents in which gambling-related content was displayed without permission using affected web servers.
-
-The security alert mentioned several indicators that could help identify potential cyberattacks. These include the unusual creation of new files on a server, the addition of administrative accounts without permission, successful logins following repeated failed access attempts, connections from servers to unfamiliar internet addresses, and unusual activity in databases.
-
-The agency has also advised investigating unauthorised changes to website configurations or operational settings, the launching of unusual programmes, and the discovery of malicious or unusual scripts in temporary folders on servers.
-
-The alert also provided a list of some suspicious IP addresses, digital identifiers or hashes of malicious files, and the locations of specific files. It advised examining the relevant servers using this information.
-
-However, it also cautioned against assuming that a file is malicious solely because its name or location appears on the list. This is because legitimate software may also contain files with the same names or in the same locations. Therefore, the file's ownership, creation time, last modified time, digital identifier and the type of activity it performs must be verified.
-
-BGD e-GOV CIRT has advised government institutions to regularly check the security of all servers, websites and software connected to the internet. The agency has urged them to promptly fix known security vulnerabilities in software and remove outdated software or software that no longer receives security support.
-
-It has advised against using the same password for multiple accounts, and recommended using strong passwords and enabling two-step identity verification. It has also said that administrative access should be disabled for employees who do not need it, and that old or unused accounts should be deactivated.
-
-The agency has advised keeping access to websites, databases and administrative systems separate within the same network. This will make it difficult for attackers to spread to other systems even if one server is affected.
-
-If suspicious activity is detected on a server, it must be disconnected from the main network as necessary. However, before cleaning it, the server logs, running programmes, network connections and necessary information must be preserved so that the nature and extent of the attack can be investigated.
-
-The agency has advised changing potentially stolen passwords, database access information and confidential application keys through secure mechanisms. In addition to the affected server, other connected servers, computers and networks must also be examined.
-
-BGD e-GOV CIRT's security alert presents a broad picture of cyberattacks on government networks. It describes activities that go beyond intrusions into websites, including taking control of servers, creating concealed entry points, collecting passwords and important information, and spreading from one server to another.
-
-However, the document is primarily a technical security alert. It outlines attack techniques and potential warning signs identified through various investigations. It contains no information about the number of affected institutions, the potential financial value of the damage, the amount of information stolen or which government services have been disrupted.
-
-Another point is that although the alert brings together IP addresses, files and other digital indicators found in various forensic investigations, the agency has not claimed that they originated from the same attacker or the same cyberattack.
-
-BGD e-GOV CIRT has advised government institutions to examine their internet-connected servers, investigate suspicious activity, preserve necessary evidence and promptly fix security vulnerabilities.</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/10/bf6a8052fabce42e4dbd4eaad1135d6b-6b19a2180c0f6.png" />
-      <enclosure url="https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/10/bf6a8052fabce42e4dbd4eaad1135d6b-6b19a2180c0f6.png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>FBI Director Kash Patel made unannounced visit to Russia, US attorney general confirms</title>
-      <link>https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf</link>
-      <guid isPermaLink="false">2a6543b94b04f4746f22391c347b8514ea225ea5</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/6ce3d1e/2147483647/strip/true/crop/5000x3334+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F11%2Fb1%2F0c501b3f64e0160e94bc22eda76e%2Fba12f802896f4e9f95d7ab8b762136e6" /&gt;&lt;br /&gt;FBI Director Kash Patel made unannounced visit to Russia, US attorney general confirms</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/6ce3d1e/2147483647/strip/true/crop/5000x3334+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F11%2Fb1%2F0c501b3f64e0160e94bc22eda76e%2Fba12f802896f4e9f95d7ab8b762136e6" />
-      <enclosure url="https://dims.apnews.com/dims4/default/6ce3d1e/2147483647/strip/true/crop/5000x3334+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F11%2Fb1%2F0c501b3f64e0160e94bc22eda76e%2Fba12f802896f4e9f95d7ab8b762136e6" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances</title>
-      <link>https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197</link>
-      <guid isPermaLink="false">9d05e0561330004398b321cd3a88253565b23dd4</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/24abe7c/2147483647/strip/true/crop/2000x1330+0+0/resize/599x398!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F80%2F1c%2Fa2c1acb7be7ceabf6e977957da64%2Fbf3ee2b8b5474afeb005fe80d44656d4" /&gt;&lt;br /&gt;Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/24abe7c/2147483647/strip/true/crop/2000x1330+0+0/resize/599x398!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F80%2F1c%2Fa2c1acb7be7ceabf6e977957da64%2Fbf3ee2b8b5474afeb005fe80d44656d4" />
-      <enclosure url="https://dims.apnews.com/dims4/default/24abe7c/2147483647/strip/true/crop/2000x1330+0+0/resize/599x398!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F80%2F1c%2Fa2c1acb7be7ceabf6e977957da64%2Fbf3ee2b8b5474afeb005fe80d44656d4" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>The House passes a short-term government funding bill to avoid a looming shutdown</title>
-      <link>https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b</link>
-      <guid isPermaLink="false">db07d24364f0953d2028f2cb9855e314fd8243d0</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/ed73e3e/2147483647/strip/true/crop/5474x3649+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F85%2Fcf%2F373815d27449b764a62febdffdc7%2F0b31dde0c4454677b6ef1e3b25bcc9f6" /&gt;&lt;br /&gt;The House passes a short-term government funding bill to avoid a looming shutdown</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/ed73e3e/2147483647/strip/true/crop/5474x3649+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F85%2Fcf%2F373815d27449b764a62febdffdc7%2F0b31dde0c4454677b6ef1e3b25bcc9f6" />
-      <enclosure url="https://dims.apnews.com/dims4/default/ed73e3e/2147483647/strip/true/crop/5474x3649+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F85%2Fcf%2F373815d27449b764a62febdffdc7%2F0b31dde0c4454677b6ef1e3b25bcc9f6" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis</title>
-      <link>https://apnews.com/article/far-right-alternative-for-germany-afd-63c1dbc6dbec88a96ea8d3eb9b52163e</link>
-      <guid isPermaLink="false">c71e9791117ecfdd0c86a48a0eb50d3f8a72dbeb</guid>
-      <description>Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-    </item>
-    <item>
-      <title>UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo</title>
-      <link>https://apnews.com/article/un-congo-ebola-who-epidemic-security-acdcbabd36a5d450cea2a2efb2dbe17d</link>
-      <guid isPermaLink="false">eec2efc82b280ef391d09537039054f1f4bdbe76</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/ab0c551/2147483647/strip/true/crop/5760x3840+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcc%2F06%2Fad03caf1cbb5b1cb2f62f27b0b5e%2F4571629aaf2d4701afa602a82ef15f57" /&gt;&lt;br /&gt;UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/ab0c551/2147483647/strip/true/crop/5760x3840+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcc%2F06%2Fad03caf1cbb5b1cb2f62f27b0b5e%2F4571629aaf2d4701afa602a82ef15f57" />
-      <enclosure url="https://dims.apnews.com/dims4/default/ab0c551/2147483647/strip/true/crop/5760x3840+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcc%2F06%2Fad03caf1cbb5b1cb2f62f27b0b5e%2F4571629aaf2d4701afa602a82ef15f57" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>EU rolls out economic defenses aimed at China in all but name</title>
-      <link>https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884</link>
-      <guid isPermaLink="false">44dea1c7fd3b38e5c3ba8cc262fe87de4a822dfd</guid>
-      <description>EU rolls out economic defenses aimed at China in all but name</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-    </item>
-    <item>
-      <title>Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance</title>
-      <link>https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408</link>
-      <guid isPermaLink="false">24cf2b40bc754d0cf7ae21906c4fd2694d32c79c</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/9bae8c8/2147483647/strip/true/crop/3622x2415+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb4%2Fbc%2Fef3f6c0748408fc2f9a1176878cf%2Fap26337674790183.jpg" /&gt;&lt;br /&gt;Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/9bae8c8/2147483647/strip/true/crop/3622x2415+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb4%2Fbc%2Fef3f6c0748408fc2f9a1176878cf%2Fap26337674790183.jpg" />
-      <enclosure url="https://dims.apnews.com/dims4/default/9bae8c8/2147483647/strip/true/crop/3622x2415+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb4%2Fbc%2Fef3f6c0748408fc2f9a1176878cf%2Fap26337674790183.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech</title>
-      <link>https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8</link>
-      <guid isPermaLink="false">a4d96a2800988a40ed7d116287933aa3ceb62e26</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/e452505/2147483647/strip/true/crop/3000x2000+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9c%2F4a%2F7a423814e9df8ef74c1c8aeb8744%2F89b66e4b87d341a2bf8e667df24705d9" /&gt;&lt;br /&gt;Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/e452505/2147483647/strip/true/crop/3000x2000+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9c%2F4a%2F7a423814e9df8ef74c1c8aeb8744%2F89b66e4b87d341a2bf8e667df24705d9" />
-      <enclosure url="https://dims.apnews.com/dims4/default/e452505/2147483647/strip/true/crop/3000x2000+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9c%2F4a%2F7a423814e9df8ef74c1c8aeb8744%2F89b66e4b87d341a2bf8e667df24705d9" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says</title>
-      <link>https://apnews.com/article/malaria-cases-worldwide-who-funding-cuts-0de04104dcacd0eac30cc63e52fbc3da</link>
-      <guid isPermaLink="false">1131093210ae94ff911cf3576f82ac337b044156</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/2bd74f8/2147483647/strip/true/crop/5500x3667+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3a%2F7b%2F283d6f9a0a163fd2b1ac3fbca646%2F6b9979e33b3a4ad9ae1524254b6bac61" /&gt;&lt;br /&gt;Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/2bd74f8/2147483647/strip/true/crop/5500x3667+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3a%2F7b%2F283d6f9a0a163fd2b1ac3fbca646%2F6b9979e33b3a4ad9ae1524254b6bac61" />
-      <enclosure url="https://dims.apnews.com/dims4/default/2bd74f8/2147483647/strip/true/crop/5500x3667+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3a%2F7b%2F283d6f9a0a163fd2b1ac3fbca646%2F6b9979e33b3a4ad9ae1524254b6bac61" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war</title>
-      <link>https://apnews.com/article/rubio-news-conference-iran-russia-ukraine-nvidia-289ecbf8053921b677823c51bfa2fc21</link>
-      <guid isPermaLink="false">9e4765469320f278ef3347db0a0eb786ab64e332</guid>
-      <description>&lt;img alt="" src="https://dims.apnews.com/dims4/default/98d4c13/2147483647/strip/true/crop/4952x3301+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F37%2Ff4%2F36388805c3ed18310e0e57bc12ba%2F318d30815541430594bc4b713738fa0d" /&gt;&lt;br /&gt;Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dims.apnews.com/dims4/default/98d4c13/2147483647/strip/true/crop/4952x3301+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F37%2Ff4%2F36388805c3ed18310e0e57bc12ba%2F318d30815541430594bc4b713738fa0d" />
-      <enclosure url="https://dims.apnews.com/dims4/default/98d4c13/2147483647/strip/true/crop/4952x3301+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F37%2Ff4%2F36388805c3ed18310e0e57bc12ba%2F318d30815541430594bc4b713738fa0d" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Bangladesh, Pakistan oppose weaponisation of shared water resources</title>
-      <link>https://www.daily-sun.com/bangladesh/913997/bangladesh-pakistan-oppose-weaponisation-of-shared-water-resources</link>
-      <guid isPermaLink="true">https://www.daily-sun.com/bangladesh/913997/bangladesh-pakistan-oppose-weaponisation-of-shared-water-resources</guid>
-      <description>Bangladesh, Pakistan have agreed to strengthen cooperation against the weaponisation of shared water resources and unilateral diversion of transboundary rivers.</description>
-      <pubDate>Thu, 10 Dec 2026 13:41:45 +0600</pubDate>
-      <media:thumbnail url="https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/09/medium/Bangladesh_Pakistan-6b198b08247aa.jpg" />
-      <enclosure url="https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/09/medium/Bangladesh_Pakistan-6b198b08247aa.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Ganges water treaty expires tomorrow; uncertainty looms over renewal</title>
-      <link>https://www.tbsnews.net/foreign-policy/ganges-water-treaty-expires-tomorrow-uncertainty-looms-over-renewal-1629781</link>
-      <guid isPermaLink="true">https://www.tbsnews.net/foreign-policy/ganges-water-treaty-expires-tomorrow-uncertainty-looms-over-renewal-1629781</guid>
-      <description>Former Indian prime minister Gowda urged both countries to keep political differences from affecting the treaty.</description>
-      <pubDate>Fri, 11 Dec 2026 06:44:28 +0600</pubDate>
-      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/28/ganges_treaty.jpg" />
-      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/28/ganges_treaty.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Chile finds Bangladesh a promising partner, its FM to visit Bangladesh early next year</title>
-      <link>https://www.tbsnews.net/foreign-policy/chile-finds-bangladesh-promising-partner-its-fm-visit-bangladesh-early-next-year</link>
-      <guid isPermaLink="true">https://www.tbsnews.net/foreign-policy/chile-finds-bangladesh-promising-partner-its-fm-visit-bangladesh-early-next-year</guid>
-      <description>Bangladesh, for its part, welcomed Chilean investors to explore opportunities in its economic zones.</description>
-      <pubDate>Fri, 11 Dec 2026 06:44:28 +0600</pubDate>
-      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/11/chile_bangladesh.png" />
-      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/11/chile_bangladesh.png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>Dhaka wants ICJ genocide judgement against Myanmar to pave way for Rohingya repatriation</title>
-      <link>https://www.tbsnews.net/bangladesh/dhaka-wants-icj-genocide-judgement-against-myanmar-pave-way-rohingya-repatriation-1629761</link>
-      <guid isPermaLink="true">https://www.tbsnews.net/bangladesh/dhaka-wants-icj-genocide-judgement-against-myanmar-pave-way-rohingya-repatriation-1629761</guid>
-      <description>In their remarks, they reaffirmed the government's commitment to upholding human rights and emphasised constructive engagement with United Nations human rights mechanisms.</description>
-      <pubDate>Fri, 11 Dec 2026 06:44:28 +0600</pubDate>
-      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/11/shama.png" />
-      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/11/shama.png" type="image/png" length="0" />
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 23:33:13 +0000</lastBuildDate>
     <item>
       <title>Biman announces HSIA's third terminal flight schedule</title>
       <link>https://www.tbsnews.net/bangladesh/biman-announces-hsias-third-terminal-flight-schedule-1629741</link>
@@ -5844,6 +5618,140 @@ Turk called for a prompt investigation into alleged human rights violations, say
       <pubDate>Wed, 16 Dec 2026 23:33:48 +0600</pubDate>
       <media:thumbnail url="https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/16/medium/G20-6b21a4e925f29.gif" />
       <enclosure url="https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/16/medium/G20-6b21a4e925f29.gif" type="image/gif" length="0" />
+    </item>
+    <item>
+      <title>Bangladesh expresses condolences over deadly mine blast in India's Asansol</title>
+      <link>https://www.tbsnews.net/foreign-policy/bangladesh-expresses-condolences-over-deadly-mine-blast-indias-asansol-1635471</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/foreign-policy/bangladesh-expresses-condolences-over-deadly-mine-blast-indias-asansol-1635471</guid>
+      <description>State Minister Humaiun Kobir conveys sympathies to bereaved families and wishes speedy rescue of those still trapped or missing.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/17/2026-12-16t182933z_1221956892_rc2v8pavhwmj_rtrmadp_3_india-blast-mine.jpg" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/17/2026-12-16t182933z_1221956892_rc2v8pavhwmj_rtrmadp_3_india-blast-mine.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Israeli strike kills 2 Nepalese peacekeepers at UN facility in Syria, UN says</title>
+      <link>https://www.tbsnews.net/world/israeli-strike-kills-2-nepalese-peacekeepers-un-facility-syria-un-says-1635466</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/world/israeli-strike-kills-2-nepalese-peacekeepers-un-facility-syria-un-says-1635466</guid>
+      <description>The Israeli military says the shell struck the UN facility inadvertently and has ordered an investigation, while the UN chief has called for accountability.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/17/un_peacekeeping_dead.jpg" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/17/un_peacekeeping_dead.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>EU and India sign free trade agreement</title>
+      <link>https://www.tbsnews.net/world/eu-and-india-sign-free-trade-agreement-1635456</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/world/eu-and-india-sign-free-trade-agreement-1635456</guid>
+      <description>The signing comes in the same ​week that India has concluded talks for pacts with the United States and Canada.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/17/modi.png" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/17/modi.png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>Dhaka airport's third terminal is an investment in Bangladesh's future: President</title>
+      <link>https://www.tbsnews.net/economy/aviation/dhaka-airports-third-terminal-investment-bangladeshs-future-president-1635276</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/economy/aviation/dhaka-airports-third-terminal-investment-bangladeshs-future-president-1635276</guid>
+      <description>Selected international flights begin using the facility, with services to expand gradually as the government targets a full transition within 14 months.</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/16/hsia_president.jpg" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/16/hsia_president.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month</title>
+      <link>https://www.tbsnews.net/world/south-asia/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-month</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/world/south-asia/militants-kill-10-civilians-soldier-pakistan-after-barrick-mine-attack-month</guid>
+      <description />
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2025/02/01/balochistan.jpg" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2025/02/01/balochistan.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>RSRM reports Tk563cr loss over three years</title>
+      <link>https://www.tbsnews.net/economy/stocks/rsrm-reports-tk563cr-loss-over-three-years-1635391</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/economy/stocks/rsrm-reports-tk563cr-loss-over-three-years-1635391</guid>
+      <description />
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2019/08/28/rsrm-logo.jpg" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2019/08/28/rsrm-logo.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>China Shock 2.0: Global industrial transformation and its implications for Bangladesh</title>
+      <link>https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635281</link>
+      <guid isPermaLink="true">https://www.tbsnews.net/thoughts/china-shock-20-global-industrial-transformation-and-its-implications-bangladesh-1635281</guid>
+      <description />
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/16/rlp4l6ejdjp7pe73t3nm7ud5ky.jpg" />
+      <enclosure url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/16/rlp4l6ejdjp7pe73t3nm7ud5ky.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Tk 790cr plan to shield key sectors from cyberattacks</title>
+      <link>https://www.thedailystar.net/business/economy/news/tk-790cr-plan-shield-key-sectors-cyberattacks-4362706</link>
+      <guid isPermaLink="true">https://www.thedailystar.net/business/economy/news/tk-790cr-plan-shield-key-sectors-cyberattacks-4362706</guid>
+      <description />
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+    </item>
+    <item>
+      <title>341 journalists imprisoned worldwide in 2026: Press rights group</title>
+      <link>https://www.thedailystar.net/news/bangladesh/rights/news/341-journalists-imprisoned-worldwide-2026-press-rights-group-4362631</link>
+      <guid isPermaLink="true">https://www.thedailystar.net/news/bangladesh/rights/news/341-journalists-imprisoned-worldwide-2026-press-rights-group-4362631</guid>
+      <description />
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+    </item>
+    <item>
+      <title>FIFA agrees $250mn CWC payout plan</title>
+      <link>https://bdnews24.com/sport/c7t9wukdfz</link>
+      <guid isPermaLink="true">https://bdnews24.com/sport/c7t9wukdfz</guid>
+      <description>[Sport] FIFA agrees $250mn CWC payout plan</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://media.assettype.com/bdnews24-english/2026-12-16/8dtnoi69/fifa-payout-171226-1.jpg?w=300" />
+      <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-16/8dtnoi69/fifa-payout-171226-1.jpg?w=300" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Google faces $1bn FTC deal over AI in schools</title>
+      <link>https://bdnews24.com/technology/rd6mks8qql</link>
+      <guid isPermaLink="true">https://bdnews24.com/technology/rd6mks8qql</guid>
+      <description>[Technology] Google faces $1bn FTC deal over AI in schools</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://media.assettype.com/bdnews24-english/2026-12-16/2rpbil81/google-ftc-ai-settlement-01-17122026.jpg?w=300" />
+      <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-16/2rpbil81/google-ftc-ai-settlement-01-17122026.jpg?w=300" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Reliance to join Repsol, ONGC in Venezuela oil project</title>
+      <link>https://bdnews24.com/business/o0y0ts2tuy</link>
+      <guid isPermaLink="true">https://bdnews24.com/business/o0y0ts2tuy</guid>
+      <description>[Business] Reliance to join Repsol, ONGC in Venezuela oil project</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://media.assettype.com/bdnews24-english/2026-12-16/8cj3k9oo/reliance-india-161226-01.jpg?w=300" />
+      <enclosure url="https://media.assettype.com/bdnews24-english/2026-12-16/8cj3k9oo/reliance-india-161226-01.jpg?w=300" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Supreme Court to hear Trump appeal in E Jean Carroll case</title>
+      <link>https://bdnews24.com/world/3p0s3yns3n</link>
+      <guid isPermaLink="true">https://bdnews24.com/world/3p0s3yns3n</guid>
+      <description>[World] Supreme Court to hear Trump appeal in E Jean Carroll case</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+      <media:thumbnail url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" />
+      <enclosure url="https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Bangladesh seeks level playing field in AI</title>
+      <link>https://thefinancialexpress.com.bd/sci-tech/bangladesh-seeks-equal-ai-access-for-developing-countries</link>
+      <guid isPermaLink="true">https://thefinancialexpress.com.bd/sci-tech/bangladesh-seeks-equal-ai-access-for-developing-countries</guid>
+      <description>Bangladesh seeks level playing field in AI</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+    </item>
+    <item>
+      <title>India pledges ‘constructive’ ties with Bangladesh</title>
+      <link>https://thefinancialexpress.com.bd/national/india-committed-to-constructive-ties-with-bangladesh-says-jaishankar</link>
+      <guid isPermaLink="true">https://thefinancialexpress.com.bd/national/india-committed-to-constructive-ties-with-bangladesh-says-jaishankar</guid>
+      <description>India pledges ‘constructive’ ties with Bangladesh</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
+    </item>
+    <item>
+      <title>Bangladesh prison conditions ‘horrific’: HRW</title>
+      <link>https://thefinancialexpress.com.bd/national/bangladesh-prison-conditions-horrific-detainees-at-risk-hrw</link>
+      <guid isPermaLink="true">https://thefinancialexpress.com.bd/national/bangladesh-prison-conditions-horrific-detainees-at-risk-hrw</guid>
+      <description>Bangladesh prison conditions ‘horrific’: HRW</description>
+      <pubDate>Thu, 17 Dec 2026 05:33:10 +0600</pubDate>
     </item>
   </channel>
 </rss>

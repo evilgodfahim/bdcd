@@ -7,23 +7,23 @@
     },
     "https://evilgodfahim.github.io/ds/business.xml": {
       "fetched": 500,
-      "passed_age": 17,
-      "capped": 17
+      "passed_age": 9,
+      "capped": 9
     },
     "https://en.prothomalo.com/feed/": {
-      "fetched": 6,
-      "passed_age": 6,
-      "capped": 6
+      "fetched": 0,
+      "passed_age": 0,
+      "capped": 0
     },
     "https://evilgodfahim.github.io/tbs/articles.xml": {
       "fetched": 500,
-      "passed_age": 135,
+      "passed_age": 174,
       "capped": 100
     },
     "https://evilgodfahim.github.io/dstar/feeds/feed.xml": {
       "fetched": 500,
-      "passed_age": 19,
-      "capped": 19
+      "passed_age": 29,
+      "capped": 29
     },
     "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml": {
       "fetched": 12,
@@ -36,8 +36,8 @@
       "capped": 100
     },
     "https://evilgodfahim.github.io/fen/fe_homepage.xml": {
-      "fetched": 110,
-      "passed_age": 110,
+      "fetched": 109,
+      "passed_age": 109,
       "capped": 100
     },
     "https://evilgodfahim.github.io/fen/fe_today.xml": {
@@ -47,13 +47,13 @@
     },
     "https://evilgodfahim.github.io/wl/pau.xml": {
       "fetched": 500,
-      "passed_age": 106,
+      "passed_age": 109,
       "capped": 100
     },
     "https://evilgodfahim.github.io/ds/todays_news.xml": {
       "fetched": 500,
-      "passed_age": 61,
-      "capped": 61
+      "passed_age": 63,
+      "capped": 63
     },
     "https://evilgodfahim.github.io/bben/feed.xml": {
       "fetched": 420,
@@ -68,16 +68,16 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 4121
+    "DIRECT": 4114
   },
-  "total_fetched": 4121,
-  "total_passed_age": 1049,
-  "total_new": 293,
-  "total_signal": 48,
+  "total_fetched": 4114,
+  "total_passed_age": 1088,
+  "total_new": 119,
+  "total_signal": 16,
   "total_longread": 0,
-  "total_signal_deduped": 48,
+  "total_signal_deduped": 16,
   "total_longread_deduped": 0,
-  "timestamp": "2026-12-16T17:33:58.446255",
+  "timestamp": "2026-12-16T23:33:14.786457",
   "total_signal_gemini": 231,
-  "total_signal_mistral": 48
+  "total_signal_mistral": 16
 }
