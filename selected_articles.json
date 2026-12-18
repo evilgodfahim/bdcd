@@ -228630,5 +228630,177 @@
     "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
     "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/18/medium/Earthquake-quake-6b257408ec0a7.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/915332",
+    "title": "Govt seeks engineering solutions to cut pollution, energy costs",
+    "link": "https://www.daily-sun.com/business/915332",
+    "description": "The government has urged chemical engineers to develop cost-effective technologies to tackle river pollution, improve",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/corporates/bgb-seizes-smuggled-goods-worth-over-tk200-crore-november-1636696",
+    "title": "BGB seizes smuggled goods worth over Tk200 crore in November",
+    "link": "https://www.tbsnews.net/economy/corporates/bgb-seizes-smuggled-goods-worth-over-tk200-crore-november-1636696",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/bgb_16x9.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/govt-launch-probashi-card-over-1cr-expatriates-mahdi-1636601",
+    "title": "Govt to launch 'Probashi Card' for over 1cr expatriates: Mahdi",
+    "link": "https://www.tbsnews.net/bangladesh/govt-launch-probashi-card-over-1cr-expatriates-mahdi-1636601",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/screenshot_2026-12-18_161639.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/markets/winter-veg-prices-still-high-despite-rising-supply-rice-gets-costlier-1636391",
+    "title": "Winter veg prices still high despite rising supply; rice gets costlier",
+    "link": "https://www.tbsnews.net/markets/winter-veg-prices-still-high-despite-rising-supply-rice-gets-costlier-1636391",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2025/11/29/image-336845-1764394010.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/editorial/connecting-bholas-gas-to-national-grid",
+    "title": "Connecting Bhola's gas to national grid",
+    "link": "https://thefinancialexpress.com.bd/editorial/connecting-bholas-gas-to-national-grid",
+    "description": "Connecting Bhola's gas to national grid",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_homepage.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/nctb-forms-probe-committee-over-textbook-seizure",
+    "title": "NCTB forms probe committee over textbook seizure",
+    "link": "https://thefinancialexpress.com.bd/national/nctb-forms-probe-committee-over-textbook-seizure",
+    "description": "NCTB forms probe committee over textbook seizure",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_homepage.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/bb-dissolves-padma-banks-board-appoints-administrator-1797618016",
+    "title": "BB dissolves Padma Bank’s board, appoints administrator",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/bb-dissolves-padma-banks-board-appoints-administrator-1797618016",
+    "description": "Bangladesh Bank dissolved the board of directors of crisis-ridden Padma...",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/ekushey-padak-winner-former-bureaucrat-asafuddowlah-passes-away-1797618141",
+    "title": "Ekushey Padak winner former bureaucrat Asafuddowlah passes away",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/ekushey-padak-winner-former-bureaucrat-asafuddowlah-passes-away-1797618141",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1797618141.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/dollar-spot-market-goes-dry-as-banks-begin-greenback-swap-1797618225",
+    "title": "Dollar spot market goes dry as banks begin greenback swap",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/dollar-spot-market-goes-dry-as-banks-begin-greenback-swap-1797618225",
+    "description": "The US dollar trade on the interbank spot market has...",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/swelling-lng-subsidy-makes-inroads-into-other-budgetary-funds-1797618355",
+    "title": "Swelling LNG subsidy makes inroads into other budgetary funds",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/swelling-lng-subsidy-makes-inroads-into-other-budgetary-funds-1797618355",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1797618355.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/gaza-aid-curbs-persist-under-new-israeli-govt-say-aid-groups-1797618580",
+    "title": "Gaza aid curbs persist under new Israeli govt, say aid groups",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/gaza-aid-curbs-persist-under-new-israeli-govt-say-aid-groups-1797618580",
+    "description": "GENEVA, Dec 18 (Reuters): The change in Israeli government a...",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/epstein-files-bill-becomes-law-after-congress-overrides-trump-veto-1797612878",
+    "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+    "link": "https://today.thefinancialexpress.com.bd/world/epstein-files-bill-becomes-law-after-congress-overrides-trump-veto-1797612878",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1797612878.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/strike-hits-crimeas-bridge-to-russia-1797612987",
+    "title": "Strike hits Crimea's bridge to Russia",
+    "link": "https://today.thefinancialexpress.com.bd/world/strike-hits-crimeas-bridge-to-russia-1797612987",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1797612987.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "4ac3a8301bb1a8b7cec24d6e597b1e927453e8f8",
+    "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
+    "link": "https://apnews.com/article/farm-bill-ethanol-beef-labeling-snap-b66ccf5bf06ad3c5d432c1cedb57c8aa",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/4d31e89/2147483647/strip/true/crop/3712x2784+0+0/resize/599x449!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F2a%2F78%2F80c9f6826fb9ed39f71a5ec53420%2F1392bb7e635c4e4db2933460c7af2447\" /><br />Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/4d31e89/2147483647/strip/true/crop/3712x2784+0+0/resize/599x449!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F2a%2F78%2F80c9f6826fb9ed39f71a5ec53420%2F1392bb7e635c4e4db2933460c7af2447",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "6f1d2b9f9317421ac75fa0a9c26006f0065b13f1",
+    "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+    "link": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+    "description": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml"
+  },
+  {
+    "id": "efc10cc0a33af91e85e3ed739bbf3fdf4f83f236",
+    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge",
+    "link": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0",
+    "description": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml"
+  },
+  {
+    "id": "73f5c86cd36f4db9fbf55b887affba254b8d98cf",
+    "title": "Japan adopts security strategy to boost the country’s defense capability and weapons industry",
+    "link": "https://apnews.com/article/japan-security-strategy-china-nuclear-submarine-drone-21a2c3c076ff168d44835b94b8f86406",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/6e29859/2147483647/strip/true/crop/5496x3664+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe9%2Fec%2F00ffb1eb69d469612035eff8fd41%2F66017f17cd8e491495aca73fc04c7b14\" /><br />Japan adopts security strategy to boost the country’s defense capability and weapons industry",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/6e29859/2147483647/strip/true/crop/5496x3664+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe9%2Fec%2F00ffb1eb69d469612035eff8fd41%2F66017f17cd8e491495aca73fc04c7b14",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "55c138922eb9e4012c8701e48a645b3516eac746",
+    "title": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats",
+    "link": "https://apnews.com/article/germany-strengthens-intelligence-agencies-bnd-bfv-0476a7130cbf75f521dc0811eedda9c3",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/128e9f1/2147483647/strip/true/crop/4023x2591+0+0/resize/240x155!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb8%2Fcb%2F855b1a7d3e8603ea58d7c8991eec%2F73b5de0a01094127a17248de78b7b980\" /><br />Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/128e9f1/2147483647/strip/true/crop/4023x2591+0+0/resize/240x155!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb8%2Fcb%2F855b1a7d3e8603ea58d7c8991eec%2F73b5de0a01094127a17248de78b7b980",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://daily-sun.com/bangladesh/915412/bgb-deploys-134-platoons-in-9-districts-to-maintain-law-and-order",
+    "title": "BGB deploys 134 platoons in 9 districts to maintain law and order",
+    "link": "https://daily-sun.com/bangladesh/915412/bgb-deploys-134-platoons-in-9-districts-to-maintain-law-and-order",
+    "description": "",
+    "published": "Sat, 19 Dec 2026 05:52:39 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml"
   }
 ]
