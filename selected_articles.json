@@ -230194,5 +230194,61 @@
     "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
     "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/20/medium/salahuddin-6b27899e9af9a.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/284-new-indicators-national-development-planning-address-local-needs-1638686",
+    "title": "284 new indicators for national development planning to address local needs",
+    "link": "https://www.tbsnews.net/bangladesh/284-new-indicators-national-development-planning-address-local-needs-1638686",
+    "description": "The new indicators account for 57% of those at the upazila level, with sustainable agriculture, decent employment and quality education emerging as leading local priorities.",
+    "published": "Mon, 21 Dec 2026 02:08:00 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2024/08/30/sdg.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/army-officers-deputed-bgb-granted-magistracy-powers-until-19-june-2027-1638646",
+    "title": "Army officers deputed to BGB granted magistracy powers until 19 June 2027",
+    "link": "https://www.tbsnews.net/bangladesh/army-officers-deputed-bgb-granted-magistracy-powers-until-19-june-2027-1638646",
+    "description": "Army officers holding the rank of captain and above and serving on deputation at BGB have been empowered to exercise the powers of special executive magistrates.",
+    "published": "Mon, 21 Dec 2026 02:08:00 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/20/bgb.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/news/govt-plans-single-vat-rate-fewer-exemptions-revenue-reform-push-4365586",
+    "title": "Govt plans single VAT rate, fewer exemptions in revenue reform push",
+    "link": "https://www.thedailystar.net/business/economy/news/govt-plans-single-vat-rate-fewer-exemptions-revenue-reform-push-4365586",
+    "description": "",
+    "published": "Mon, 21 Dec 2026 02:08:00 +0600",
+    "source": "https://evilgodfahim.github.io/dstar/feeds/feed.xml"
+  },
+  {
+    "id": "https://bdnews24.com/world/6hc16dnt4d",
+    "title": "Ukrainian strikes halt Crimean Bridge traffic: Kyiv",
+    "link": "https://bdnews24.com/world/6hc16dnt4d",
+    "description": "[World] Ukrainian strikes halt Crimean Bridge traffic: Kyiv",
+    "published": "Mon, 21 Dec 2026 02:08:00 +0600",
+    "source": "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml",
+    "thumbnail": "https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "fb0e841dfa822d6973d76fce6500b0b98290dfa4",
+    "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+    "link": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/f7f22d0/2147483647/strip/true/crop/3659x2439+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F05%2F0e%2F93928f67b3cab7a251ba2ce239fe%2F150b2938608d47818cf8583fdc06b26d\" /><br />Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+    "published": "Mon, 21 Dec 2026 02:08:00 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/f7f22d0/2147483647/strip/true/crop/3659x2439+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F05%2F0e%2F93928f67b3cab7a251ba2ce239fe%2F150b2938608d47818cf8583fdc06b26d",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "801f4b29d198ca5b2c7fe261bbaa544bd97b297c",
+    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
+    "link": "https://apnews.com/article/congo-ebola-world-health-organization-kivu-tedros-2ed0ec11e372900e0ab5ca48bbb9296f",
+    "description": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
+    "published": "Mon, 21 Dec 2026 02:08:00 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml"
   }
 ]
