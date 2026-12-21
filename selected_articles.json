@@ -230612,5 +230612,25 @@
     "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
     "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/20/medium/Deaths-from-Gopalganj--6b27db37ba4b4.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/europe/police-arrest-hundreds-anti-government-protests-erupt-across-france-amid-christmas",
+    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+    "link": "https://www.tbsnews.net/worldbiz/europe/police-arrest-hundreds-anti-government-protests-erupt-across-france-amid-christmas",
+    "description": "An estimated 73,000 people took to the streets, including 5,500 in Paris, said the Interior Ministry, which earlier announced the deployment of 70,000 police and security forces to maintain public order.",
+    "published": "Mon, 21 Dec 2026 08:27:05 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/21/screenshot_2026-12-21_080444.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/oil-prices-rise-supply-worries-stoked-middle-east-attacks-1638716",
+    "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+    "link": "https://www.tbsnews.net/world/oil-prices-rise-supply-worries-stoked-middle-east-attacks-1638716",
+    "description": "Brent jumped 6% last week, its first weekly gain in ​three weeks, while WTI rose more than 5%, as an escalation in ⁠attacks by Iran on tankers in the Middle East and by ​the Houthis on Saudi Arabia raised concerns about potential supply disruptions.",
+    "published": "Mon, 21 Dec 2026 08:27:05 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/03/04/screenshot_2026-03-04_074024.png",
+    "thumbnail_type": "image/png"
   }
 ]
