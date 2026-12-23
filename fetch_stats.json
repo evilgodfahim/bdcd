@@ -7,8 +7,8 @@
     },
     "https://evilgodfahim.github.io/ds/business.xml": {
       "fetched": 500,
-      "passed_age": 29,
-      "capped": 29
+      "passed_age": 20,
+      "capped": 20
     },
     "https://en.prothomalo.com/feed/": {
       "fetched": 10,
@@ -17,13 +17,13 @@
     },
     "https://evilgodfahim.github.io/tbs/articles.xml": {
       "fetched": 500,
-      "passed_age": 116,
-      "capped": 100
+      "passed_age": 29,
+      "capped": 29
     },
     "https://evilgodfahim.github.io/dstar/feeds/feed.xml": {
       "fetched": 500,
-      "passed_age": 24,
-      "capped": 24
+      "passed_age": 29,
+      "capped": 29
     },
     "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml": {
       "fetched": 12,
@@ -47,18 +47,18 @@
     },
     "https://evilgodfahim.github.io/wl/pau.xml": {
       "fetched": 500,
-      "passed_age": 59,
-      "capped": 59
+      "passed_age": 55,
+      "capped": 55
     },
     "https://evilgodfahim.github.io/ds/todays_news.xml": {
       "fetched": 500,
-      "passed_age": 63,
-      "capped": 63
+      "passed_age": 61,
+      "capped": 61
     },
     "https://evilgodfahim.github.io/bben/feed.xml": {
-      "fetched": 467,
-      "passed_age": 10,
-      "capped": 10
+      "fetched": 472,
+      "passed_age": 6,
+      "capped": 6
     },
     "https://evilgodfahim.github.io/wl/reuters.xml": {
       "fetched": 500,
@@ -68,16 +68,16 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 4164
+    "DIRECT": 4169
   },
-  "total_fetched": 4164,
-  "total_passed_age": 998,
-  "total_new": 56,
-  "total_signal": 12,
+  "total_fetched": 4169,
+  "total_passed_age": 897,
+  "total_new": 120,
+  "total_signal": 33,
   "total_longread": 0,
-  "total_signal_deduped": 12,
+  "total_signal_deduped": 33,
   "total_longread_deduped": 0,
-  "timestamp": "2026-12-23T07:08:20.133102",
+  "timestamp": "2026-12-23T14:50:22.620520",
   "total_signal_gemini": 231,
-  "total_signal_mistral": 12
+  "total_signal_mistral": 33
 }
