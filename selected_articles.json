@@ -232970,5 +232970,223 @@
     "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
     "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/23/medium/BB-05-6b2bc4e68d971.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916237",
+    "title": "Govt detects signs of compromise on 84 servers",
+    "link": "https://www.daily-sun.com/business/916237",
+    "description": "Over 5,700 IP addresses blocked; initial probe finds no evidence of data theft or ransomware attacks",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/23/medium/14--B1--23-12-2026-ds-6b2abf43970ba.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916234",
+    "title": "Govt forms wage board for EPZ workers",
+    "link": "https://www.daily-sun.com/business/916234",
+    "description": "11-member panel to review minimum wage, assess living costs and industrial capacity",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/23/medium/181c89157ea1916397a0f39caf575dc7-6b2aeccf551f9.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916364/bb-announces-special-loans-to-pay-rmg-workers-wages",
+    "title": "BB announces special loans to pay RMG workers’ wages",
+    "link": "https://www.daily-sun.com/business/916364/bb-announces-special-loans-to-pay-rmg-workers-wages",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916362/bangladesh-seeks-temporary-suspension-of-freight-trains-from-indi",
+    "title": "Bangladesh seeks suspension of freight trains on Darshana-Gede route until 31 Dec",
+    "link": "https://www.daily-sun.com/business/916362/bangladesh-seeks-temporary-suspension-of-freight-trains-from-indi",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916361/overseas-employment-falls-35-despite-rise-in-remittance",
+    "title": "Overseas employment falls 35% despite rise in remittance",
+    "link": "https://www.daily-sun.com/business/916361/overseas-employment-falls-35-despite-rise-in-remittance",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/thoughts/bangladeshs-sukuk-market-needs-rules-it-grows-1641641",
+    "title": "Bangladesh’s sukuk market needs rules before it grows",
+    "link": "https://www.tbsnews.net/thoughts/bangladeshs-sukuk-market-needs-rules-it-grows-1641641",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/bangladesh_bank_bb_central_bank_2.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/508-executive-magistrates-be-deployed-first-phase-polls-1641606",
+    "title": "508 executive magistrates to be deployed for first-phase UP polls",
+    "link": "https://www.tbsnews.net/bangladesh/508-executive-magistrates-be-deployed-first-phase-polls-1641606",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/screenshot_2026-12-20_130140.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/bb-seeks-cyberattack-loss-reports-banks-within-2-days-1641541",
+    "title": "BB seeks cyberattack loss reports from banks within 2 days",
+    "link": "https://www.tbsnews.net/economy/banking/bb-seeks-cyberattack-loss-reports-banks-within-2-days-1641541",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/09/26/bangladesh_bank_1.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/energy/energy-sector-procurement-proposals-worth-over-tk21000cr-receive-nods-cabinet-1641411",
+    "title": "Energy sector procurement proposals worth over Tk21,000cr receive nods from cabinet",
+    "link": "https://www.tbsnews.net/economy/energy/energy-sector-procurement-proposals-worth-over-tk21000cr-receive-nods-cabinet-1641411",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/03/12/disel.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/international-standard-laboratories-be-established-detect-food-adulteration-food-minister",
+    "title": "International-standard laboratories to be established to detect food adulteration: Food minister",
+    "link": "https://www.tbsnews.net/bangladesh/international-standard-laboratories-be-established-detect-food-adulteration-food-minister",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/23/food_minister.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/policy-rate-cut-unrealistic-premature-1641396",
+    "title": "Policy rate cut 'unrealistic', 'premature'",
+    "link": "https://www.tbsnews.net/economy/banking/policy-rate-cut-unrealistic-premature-1641396",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/23/former-bangladesh-bank-governor-ahsan-h-mansur-and-former-world-bank-economist-dr-zahid-hossain.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/world-bank-approves-378-million-support-bangladeshs-health-digital-sectors-1640986",
+    "title": "World Bank approves $378 million to support Bangladesh's health, digital sectors",
+    "link": "https://www.tbsnews.net/bangladesh/world-bank-approves-378-million-support-bangladeshs-health-digital-sectors-1640986",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/tbs/articles.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/08/world_bank.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/bangladesh/8qqppxbyqu",
+    "title": "Maruf Mallick named Bangla Academy chief",
+    "link": "https://bdnews24.com/bangladesh/8qqppxbyqu",
+    "description": "[Bangladesh] Maruf Mallick named Bangla Academy chief",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-12-23/kv7kp1gm/maruf_mollik_bangla_academy_231226.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/world/5psrtf7m6l",
+    "title": "Russian strikes kill 19 in Ukraine before Christmas truce",
+    "link": "https://bdnews24.com/world/5psrtf7m6l",
+    "description": "[World] Russian strikes kill 19 in Ukraine before Christmas truce",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/bd24ar/feeds/feed.xml",
+    "thumbnail": "https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/bb-lowers-policy-rate-to-90pc-to-help-boost-pvt-sector-credit-flow-1798049363",
+    "title": "BB lowers policy rate to 9.0pc to help boost pvt sector credit flow",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/bb-lowers-policy-rate-to-90pc-to-help-boost-pvt-sector-credit-flow-1798049363",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1798049363.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/government-opens-marine-fuel-imports-to-pvt-sector-1798049795",
+    "title": "Government opens marine fuel imports to pvt sector",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/government-opens-marine-fuel-imports-to-pvt-sector-1798049795",
+    "description": "Bangladesh has opened its marine fuel import and bunkering business...",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/us-cotton-imports-surge-76pc-as-mills-eye-tariff-relief-1798049908",
+    "title": "US cotton imports surge 76pc as mills eye tariff relief",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/us-cotton-imports-surge-76pc-as-mills-eye-tariff-relief-1798049908",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1798049907.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/pakistani-airstrike-in-afghanistan-kills-12-1798040519",
+    "title": "Pakistani airstrike in Afghanistan kills 12",
+    "link": "https://today.thefinancialexpress.com.bd/world/pakistani-airstrike-in-afghanistan-kills-12-1798040519",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/fen/fe_today.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1798040519.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "9b0c3f62902ecebbcbd8f57a16ee80fc60f548c2",
+    "title": "UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader",
+    "link": "https://apnews.com/article/un-caretaker-secretary-general-pollard-guterres-0f15911af66bf8e17f5c923582916725",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/549b69f/2147483647/strip/true/crop/4025x2483+0+0/resize/599x370!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F38%2F40%2F47c552ae45886e347396b124fa43%2F1d77ab889f344f609412b123166c49cf\" /><br />UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/549b69f/2147483647/strip/true/crop/4025x2483+0+0/resize/599x370!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F38%2F40%2F47c552ae45886e347396b124fa43%2F1d77ab889f344f609412b123166c49cf",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/916370/india-debunks-claims-of-nsa-bangladesh-army-chief-meeting",
+    "title": "India debunks claims of NSA-Bangladesh Army chief meeting",
+    "link": "https://www.daily-sun.com/diplomacy/916370/india-debunks-claims-of-nsa-bangladesh-army-chief-meeting",
+    "description": "The ministry also warned people against fake news and propaganda being spread through 'dubious social media accounts'...",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/23/medium/Indian-Ministry-of-External-Affairs-6b2c049a025a4.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/bangladesh/916368/film-actress-mahiya-mahi-pregnant-for-17-weeks-police-tell-court",
+    "title": "Film actress Mahiya Mahi pregnant for 17 weeks, police tell court",
+    "link": "https://www.daily-sun.com/bangladesh/916368/film-actress-mahiya-mahi-pregnant-for-17-weeks-police-tell-court",
+    "description": "Film actress Mahiya Mahi is 17 weeks pregnant, police told a Dhaka court on Wednesday in the middle of her",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/23/medium/mahiya-mahi-6b2c021e0d2cd.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://daily-sun.com/bangladesh/916290/bgb-rejects-false-report-alleging-army-chief-reprimanded-its-dg",
+    "title": "BGB rejects 'false' report alleging Army Chief reprimanded its DG",
+    "link": "https://daily-sun.com/bangladesh/916290/bgb-rejects-false-report-alleging-army-chief-reprimanded-its-dg",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml"
+  },
+  {
+    "id": "https://daily-sun.com/diplomacy/916281/ex-us-diplomat-holds-india-accountable-for-sheltering-hasina-violence-in-bangladesh",
+    "title": "Ex-US diplomat holds India accountable for sheltering Hasina, violence in Bangladesh",
+    "link": "https://daily-sun.com/diplomacy/916281/ex-us-diplomat-holds-india-accountable-for-sheltering-hasina-violence-in-bangladesh",
+    "description": "",
+    "published": "Thu, 24 Dec 2026 06:27:02 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml"
   }
 ]
