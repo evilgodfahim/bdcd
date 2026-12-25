@@ -234028,5 +234028,93 @@
     "description": "",
     "published": "Fri, 25 Dec 2026 06:06:34 +0600",
     "source": "https://evilgodfahim.github.io/ds/todays_news.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/south-asia/death-toll-suicide-bombing-funeral-northwestern-pakistan-rises-27-1642656",
+    "title": "Death toll from suicide bombing at funeral in northwestern Pakistan rises to 27",
+    "link": "https://www.tbsnews.net/world/south-asia/death-toll-suicide-bombing-funeral-northwestern-pakistan-rises-27-1642656",
+    "description": "No group has claimed responsibility for the bombing.",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/24/35wurcor45nbzbpqvtokmzrvvq.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/cuba-edge-rumors-potential-us-military-action-rattle-island-1642631",
+    "title": "Cuba on edge as rumors of potential US military action rattle island",
+    "link": "https://www.tbsnews.net/world/cuba-edge-rumors-potential-us-military-action-rattle-island-1642631",
+    "description": "The New York Times reported this week that the US is ramping up plans for possible military or covert action ​in Cuba, potentially including attacks on Cuba's fleet of military drones.",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/03/15/cuba.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-1642626",
+    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+    "link": "https://www.tbsnews.net/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-1642626",
+    "description": "The legislation strengthens US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of AI chip leader Nvidia's (NVDA.O), dealings with China.",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://tbsnews.net/top-news/rss.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/15/trump_15d.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916390",
+    "title": "Banks must refund customers’ money lost in cyberattacks: BB",
+    "link": "https://www.daily-sun.com/business/916390",
+    "description": "Banks will have to refund customers’ money lost in cyberattacks if the losses result from",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml"
+  },
+  {
+    "id": "613aaa8b-51d4-4680-adba-56c0adb78eb1",
+    "title": "Japan agrees record $10 billion in US troop hosting payment",
+    "link": "https://en.prothomalo.com/international/asia/gjmjr29ebr",
+    "description": "\n<p>Japan will increase its contribution to the cost of hosting US troops by more than 50 per cent to a record 1.66 trillion yen (USD 10.25 billion) over five years, the government said on Friday.</p><p>Japan's contribution, known as \"host nation support\", will cover the fiscal years 2027 to 2031, up from around 1.1 trillion yen over the previous five-year period. The new budget also includes funding for a new headquarters building for US Forces Japan.</p><p>\"As the regional security environment becomes increasingly challenging, it is essential to maintain a stable US military presence in Japan and strengthen the deterrence and response capabilities of the Japan-US alliance,\" Japanese Foreign Minister Toshimitsu Motegi told reporters.</p><p>Japan is home to the largest concentration of US troops stationed overseas, helping fund a military presence that deters China and North Korea and anchors American power in Asia.</p><p>The payments have drawn criticism from opponents of the large US military presence in Japan, which dates back to the country's defeat in World War Two.</p><p>Much of the money flows back into Japan's economy, however, with Tokyo's contribution covering the wages of Japanese workers on US bases, utilities and maintenance.</p><p>The announcement followed months of negotiations between Tokyo and Washington, with Japanese news outlets reporting that the Trump administration had initially demanded Japan pay as much as three trillion yen.</p>",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://en.prothomalo.com/feed/",
+    "thumbnail": "https://media.prothomalo.com/prothomalo-english/import/media/2018/12/19/1d2579bf8a1c1f0906c65fe80b7229bb-Japan-USA.jpg?w=280",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/916614/iran-claims-3-vessels-damaged-by-mines-in-hormuz-2-us-drones-downed",
+    "title": "Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed",
+    "link": "https://www.daily-sun.com/world/916614/iran-claims-3-vessels-damaged-by-mines-in-hormuz-2-us-drones-downed",
+    "description": "At least three oil tankers were damaged in the Strait of Hormuz in the 24 hours till Friday dawn, Iranian",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/25/medium/US-Military-Attack-against-Iran-6b2daa09697a8.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/916621/china-shares-lab-findings-on-mers-cases-who",
+    "title": "China shares lab findings on MERS cases: WHO",
+    "link": "https://www.daily-sun.com/world/916621/china-shares-lab-findings-on-mers-cases-who",
+    "description": "China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/25/medium/China-shares-lab-findings-on-MERS-cases-6b2dee6fb4493.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/916618/libya-reopens-tripoli-airport-after-12-year-closure",
+    "title": "Libya reopens Tripoli airport after 12-year closure",
+    "link": "https://www.daily-sun.com/world/916618/libya-reopens-tripoli-airport-after-12-year-closure",
+    "description": "Libya on Thursday reopened Tripoli airport, which had been closed since 2014 after it was destroyed during the armed conflict",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/25/medium/Tripoli-airport-6b2ddd687a944.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/916615/hezbollah-announces-christmas-pause-on-protests",
+    "title": "Hezbollah announces Christmas pause on protests",
+    "link": "https://www.daily-sun.com/world/916615/hezbollah-announces-christmas-pause-on-protests",
+    "description": "Hezbollah announced on Thursday that it was suspending protests for Christmas after more than three weeks of demonstrations against the",
+    "published": "Fri, 25 Dec 2026 11:49:35 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/25/medium/Christmas--6b2dd4ce33ae9.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]
