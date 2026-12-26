@@ -235236,5 +235236,65 @@
     "description": "The government is working to finalise a key agreement on...",
     "published": "Sun, 27 Dec 2026 02:11:25 +0600",
     "source": "https://evilgodfahim.github.io/fen/fe_today.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916582",
+    "title": "Bonded warehouse abuse drains revenue, hurts local mills",
+    "link": "https://www.daily-sun.com/business/916582",
+    "description": "NBR detects nearly Tk500cr in suspected duty and tax evasion; over 200 exporters face special audits",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/916527",
+    "title": "BB keeps digital banking curbs pending full security clearance",
+    "link": "https://www.daily-sun.com/business/916527",
+    "description": "Bangladesh Bank has ruled out a full-scale resumption of digital banking services until cybersecurity risks are addressed and the National",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/ds/business.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/25/medium/1--F--25-12-2026-ds-6b2d5f22b44c5.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/news/ipo-rules-overhauled-bring-good-firms-market-4370326",
+    "title": "IPO rules overhauled to bring  good firms to market",
+    "link": "https://www.thedailystar.net/business/economy/news/ipo-rules-overhauled-bring-good-firms-market-4370326",
+    "description": "",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/dstar/feeds/feed.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/indian-perspective-what-new-ganges-water-treaty-must-prioritise-4370271",
+    "title": "An Indian perspective: What a new Ganges water treaty must prioritise",
+    "link": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/indian-perspective-what-new-ganges-water-treaty-must-prioritise-4370271",
+    "description": "",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/dstar/feeds/feed.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/global-economy/news/dollar-heads-best-year-2022-4370401",
+    "title": "Dollar heads for best year since 2022",
+    "link": "https://www.thedailystar.net/business/global-economy/news/dollar-heads-best-year-2022-4370401",
+    "description": "The US dollar slipped ​against the euro in thin holiday trading on Thursday but the index remained on course for its ‌strongest year since 2022, buoyed by expectations of further Federal Reserve interest rate hikes, while the Chinese yuan gained after Washington and Beijing extended their trade truce.",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/dstar/feeds/feed.xml"
+  },
+  {
+    "id": "c85922760bdef55dbbbca6f1698270584d8b3560",
+    "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+    "link": "https://apnews.com/article/israel-strike-hezbollah-6258d868814cc80d84033723ce013083",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/43e01be/2147483647/strip/true/crop/6000x4000+0+0/resize/727x485!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fae%2F5e%2F4be4399d74aea2816920505ed011%2F0ccdd681a9314038a9a1ba22da12b1fe\" /><br />Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/wl/pau.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/43e01be/2147483647/strip/true/crop/6000x4000+0+0/resize/727x485!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fae%2F5e%2F4be4399d74aea2816920505ed011%2F0ccdd681a9314038a9a1ba22da12b1fe",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://daily-sun.com/diplomacy/916787/india-won-t-allow-hasina-to-travel-anywhere-without-valid-documents-analysts",
+    "title": "India won’t allow Hasina to travel anywhere without valid documents: Analysts",
+    "link": "https://daily-sun.com/diplomacy/916787/india-won-t-allow-hasina-to-travel-anywhere-without-valid-documents-analysts",
+    "description": "",
+    "published": "Sun, 27 Dec 2026 05:43:07 +0600",
+    "source": "https://evilgodfahim.github.io/ds/todays_news.xml"
   }
 ]
